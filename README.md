@@ -5,11 +5,11 @@
 
 In meiner Weiterbildung zum Digital Sales Manager entwickle ich Arbeitsproben für Lead-Routing, CRM und Vertriebsreporting. Bei der Umsetzung definiere ich die fachlichen Anforderungen, baue Prototypen mit KI-Coding-Agenten und prüfe die Ergebnisse.
 
-[LeadPilot-Fallstudie ansehen](https://portfolio.marc-poenisch.workers.dev/cases/leadpilot) · [Bewerbungsportfolio](https://portfolio.marc-poenisch.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/marc-poenisch/)
+[LeadPilot-Fallstudie ansehen](https://marc-poenisch.de/cases/leadpilot) · [Bewerbungsportfolio](https://marc-poenisch.de/) · [LinkedIn](https://www.linkedin.com/in/marc-poenisch/)
 
 ## Lead-Routing in der Praxis
 
-Für eine Anfrage eines Unternehmens mit 42 Beschäftigten ordnet meine Demo Inside Sales zu und legt im CRM eine Folgeaufgabe an. Ab 50 Beschäftigten übernimmt das Account Management. Eine erneute Anfrage mit derselben E-Mail-Adresse erzeugt keine zweite Folgeaufgabe. [Lead-Routing-Demo öffnen](https://portfolio.marc-poenisch.workers.dev/cases/lead-routing)
+Für eine Anfrage eines Unternehmens mit 42 Beschäftigten ordnet meine Demo Inside Sales zu und legt im CRM eine Folgeaufgabe an. Ab 50 Beschäftigten übernimmt das Account Management. Eine erneute Anfrage mit derselben E-Mail-Adresse erzeugt keine zweite Folgeaufgabe. [Lead-Routing-Demo öffnen](https://marc-poenisch.de/cases/lead-routing)
 
 ## Woran ich arbeite
 
@@ -21,9 +21,9 @@ Für eine Anfrage eines Unternehmens mit 42 Beschäftigten ordnet meine Demo Ins
 
 ![Projektkarte mit der Lernportal WebApp im Zentrum. Das Lernportal enthält den IHK- und den Salesforce-Zertifizierungstrainer. Der Salesforce-Trainer hat zusätzlich ein eigenes Repository. Ein weiterer Zweig führt über JobScout zum RevOps-Portfolio. Takt und ApartmentHunter sind eigenständige Projekte.](assets/projektkarte.png)
 
-- **[LeadPilot](https://portfolio.marc-poenisch.workers.dev/cases/leadpilot)** · Dashboard-CRM für ein fiktives B2B-SaaS-Unternehmen. [Code auf GitHub](https://github.com/mapoenisch/leadpilot-dashboard-crm-v2)
-- **[Lead-Routing](https://portfolio.marc-poenisch.workers.dev/cases/lead-routing)** · Zuständigkeit zuweisen und Folgeaufgabe im CRM anlegen.
-- **[KI-Prospecting](https://portfolio.marc-poenisch.workers.dev/cases/ki-prospecting)** · Demo zur Recherche und Bewertung von Zielkunden.
+- **[LeadPilot](https://marc-poenisch.de/cases/leadpilot)** · Dashboard-CRM für ein fiktives B2B-SaaS-Unternehmen. [Code auf GitHub](https://github.com/mapoenisch/leadpilot-dashboard-crm-v2)
+- **[Lead-Routing](https://marc-poenisch.de/cases/lead-routing)** · Zuständigkeit zuweisen und Folgeaufgabe im CRM anlegen.
+- **[KI-Prospecting](https://marc-poenisch.de/cases/ki-prospecting)** · Demo zur Recherche und Bewertung von Zielkunden.
 - **[Salesforce-Trainer](https://github.com/mapoenisch/salesforce-zertifizierungs-app)** · Eigenständige Lern-App mit Wiederholungen und Prüfungstraining.
 
 ### LeadPilot Dashboard
@@ -37,7 +37,7 @@ Der Screenshot zeigt die Vorschau des Dashboard-Editors aus LeadPilot 4.0.0 mit 
 
 ![Wöchentliche Commits auf main ohne Merge-Commits von September bis Dezember 2026. Höchststand mit 275 Commits in der Woche ab 5. Oktober.](assets/leadpilot-commits.png)
 
-Stand 09.12.2026. [LeadPilot-Fallstudie ansehen](https://portfolio.marc-poenisch.workers.dev/cases/leadpilot)
+Stand 09.12.2026. [LeadPilot-Fallstudie ansehen](https://marc-poenisch.de/cases/leadpilot)
 
 ### Projekt-Timeline
 
@@ -79,4 +79,4 @@ JobScout und ApartmentHunter sind nach dem ersten Projekt-Commit datiert, die ü
 
 ## Portfolio und Kontakt
 
-[Bewerbungsportfolio](https://portfolio.marc-poenisch.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/marc-poenisch/)
+[Bewerbungsportfolio](https://marc-poenisch.de/) · [LinkedIn](https://www.linkedin.com/in/marc-poenisch/)
